@@ -1,16 +1,21 @@
-# projeto_1
+# Projeto SENAI - Interface de Autenticação
 
-A new Flutter project.
+Este projeto consiste no desenvolvimento das telas de **Login**, **Cadastro** e **Recuperação de Senha** para um aplicativo mobile utilizando o framework **Flutter**. O objetivo é criar uma experiência de usuário fluida e profissional, seguindo a identidade visual institucional do SENAI.
 
-## Getting Started
+## 📸 Demonstração das Telas
 
-This project is a starting point for a Flutter application.
+As telas foram projetadas com foco em usabilidade:
+1. **Login:** Entrada minimalista com header escuro.
+2. **Cadastro:** Formulário completo com cores vibrantes (Vermelho SENAI).
+3. **Recuperação:** Fluxo direto para suporte ao usuário.
 
-A few resources to get you started if this is your first Flutter project:
+## 📁 Estrutura do Projeto
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+A organização do código foi estruturada para facilitar a manutenção e escalabilidade:
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```text
+lib/
+└── ui/
+    ├── login_page.dart
+    ├── cadastro_page.dart
+    └── recuperar_senha_page.dart
